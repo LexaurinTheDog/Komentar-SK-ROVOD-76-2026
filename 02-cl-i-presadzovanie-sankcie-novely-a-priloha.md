@@ -122,7 +122,7 @@ Príklad: Stredne veľký zamestnávateľ so 120 zamestnancami, ktorý pripravuj
 
 Ustanovenie § 15 ukladá Štatistickému úradu Slovenskej republiky každoročne poskytovať Európskej komisii (Eurostatu) aktuálne údaje na výpočet rozdielu v odmeňovaní v neupravenej forme za kalendárny rok, a to v rozsahu ustanovenom v údajovej základni (poznámka [19]).
 
-Od 1. 1. 2027 bolo ustanovenie prispôsobené zákonu č. 344/2026 Z. z. o oficiálnej štatistike: nadpis „Štátna štatistika“ sa nahradil nadpisom „Oficiálna štatistika“ a namiesto programu štátnych štatistických zisťovaní sa rozsah údajov odvíja od údajovej základne podľa § 19 tohto zákona, na ktorý odkazuje poznámka [19]. Vecná podstata povinnosti štatistického úradu – každoročné poskytovanie neupravených údajov Eurostatu – zostala zachovaná.
+Od 1. 1. 2027 bolo ustanovenie prispôsobené zákonu č. 344/2026 Z. z. o oficiálnej štatistike: nadpis „Štátna štatistika“ sa nahradil nadpisom „Oficiálna štatistika“ a namiesto programu štátnych štatistických zisťovaní sa rozsah údajov odvíja od údajovej základne podľa § 19 zákona o oficiálnej štatistike, na ktorý odkazuje poznámka [19]. Vecná podstata povinnosti štatistického úradu – každoročné poskytovanie neupravených údajov Eurostatu – zostala zachovaná.
 
 Ustanovenie dopĺňa systém monitorovania podľa § 14 o rovinu celoštátnej štatistiky. Kým správy o odmeňovaní podľa § 8 prinášajú údaje za jednotlivých zamestnávateľov a ministerstvo práce ich zverejňuje v porovnateľnej podobe, štatistický úrad poskytuje údaje za celé hospodárstvo. „Neupravená forma“ znamená, že rozdiel sa počíta bez očistenia o faktory, ako je odvetvie, vzdelanie či pracovný čas; vyjadruje teda celkovú mieru rozdielu v odmenách mužov a žien, nie mieru diskriminácie.
 
