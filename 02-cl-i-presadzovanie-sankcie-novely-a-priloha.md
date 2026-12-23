@@ -112,19 +112,21 @@ Odsek 5 zakladá podporu – technickú pomoc a odbornú prípravu – pre zames
 
 Príklad: Stredne veľký zamestnávateľ so 120 zamestnancami, ktorý pripravuje prvú správu podľa § 8 ods. 3, môže požiadať ministerstvo o odbornú prípravu podľa ods. 5 a pri tvorbe kategórií vychádzať z metodiky zverejnenej podľa ods. 4.
 
-### § 15 — Štátna štatistika
+### § 15 — Oficiálna štatistika
 
 **Znenie predpisu:**
 
-> Štatistický úrad Slovenskej republiky každoročne poskytuje Európskej komisii (Eurostatu) aktuálne údaje na výpočet rozdielu v odmeňovaní v neupravenej forme za kalendárny rok v rozsahu ustanovenom v programe štátnych štatistických zisťovaní.[19]
+> Štatistický úrad Slovenskej republiky každoročne poskytuje Európskej komisii (Eurostatu) aktuálne údaje na výpočet rozdielu v odmeňovaní v neupravenej forme za kalendárny rok v rozsahu ustanovenom v údajovej základni.[19]
 
-*Poznámka pod čiarou:* [19] § 12 zákona č. 540/2001 Z. z. o štátnej štatistike v znení neskorších predpisov.
+*Poznámka pod čiarou:* [19] § 19 zákona č. 344/2026 Z. z. o oficiálnej štatistike a o zmene a doplnení niektorých zákonov (zákon o oficiálnej štatistike).
 
-Ustanovenie § 15 ukladá Štatistickému úradu Slovenskej republiky každoročne poskytovať Európskej komisii (Eurostatu) aktuálne údaje na výpočet rozdielu v odmeňovaní v neupravenej forme za kalendárny rok, a to v rozsahu ustanovenom v programe štátnych štatistických zisťovaní (poznámka [19]).
+Ustanovenie § 15 ukladá Štatistickému úradu Slovenskej republiky každoročne poskytovať Európskej komisii (Eurostatu) aktuálne údaje na výpočet rozdielu v odmeňovaní v neupravenej forme za kalendárny rok, a to v rozsahu ustanovenom v údajovej základni (poznámka [19]).
+
+Od 1. 1. 2027 bolo ustanovenie prispôsobené zákonu č. 344/2026 Z. z. o oficiálnej štatistike: nadpis „Štátna štatistika“ sa nahradil nadpisom „Oficiálna štatistika“ a namiesto programu štátnych štatistických zisťovaní sa rozsah údajov odvíja od údajovej základne podľa § 19 tohto zákona, na ktorý odkazuje poznámka [19]. Vecná podstata povinnosti štatistického úradu – každoročné poskytovanie neupravených údajov Eurostatu – zostala zachovaná.
 
 Ustanovenie dopĺňa systém monitorovania podľa § 14 o rovinu celoštátnej štatistiky. Kým správy o odmeňovaní podľa § 8 prinášajú údaje za jednotlivých zamestnávateľov a ministerstvo práce ich zverejňuje v porovnateľnej podobe, štatistický úrad poskytuje údaje za celé hospodárstvo. „Neupravená forma“ znamená, že rozdiel sa počíta bez očistenia o faktory, ako je odvetvie, vzdelanie či pracovný čas; vyjadruje teda celkovú mieru rozdielu v odmenách mužov a žien, nie mieru diskriminácie.
 
-Ustanovenie nezakladá nové povinnosti zamestnávateľov; ich povinnosti voči štatistickému úradu vyplývajú z predpisu o štátnej štatistike a programu štátnych štatistických zisťovaní, na ktoré poznámka odkazuje. Údaje podľa § 15 sú oddelené od údajov podľa § 8 a nemožno ich použiť na posúdenie konkrétneho zamestnávateľa. Prvý termín odovzdania upravuje § 18 ods. 7.
+Ustanovenie nezakladá nové povinnosti zamestnávateľov; ich prípadné povinnosti voči štatistickému úradu vyplývajú zo zákona o oficiálnej štatistike a z údajovej základne, na ktoré poznámka odkazuje. Údaje podľa § 15 sú oddelené od údajov podľa § 8 a nemožno ich použiť na posúdenie konkrétneho zamestnávateľa. Prvý termín odovzdania upravuje § 18 ods. 7.
 
 ### § 16 — Správne delikty
 
@@ -168,7 +170,7 @@ Výnimka sa vzťahuje na všetky informácie „podľa tohto zákona“ – teda
 >
 > (2) Informáciu podľa § 6 ods. 1 písm. b) zamestnávateľ poskytne prvý krát za rok 2027.
 >
-> (3) Zamestnávateľ, ktorý zamestnáva najmenej 150 zamestnancov, je povinný poskytnúť ministerstvu práce prvú správu o odmeňovaní do 7. júna 2027 za obdobie od 1. augusta 2026 do 31. decembra 2026.
+> (3) Zamestnávateľ, ktorý zamestnáva najmenej 150 zamestnancov, je povinný poskytnúť ministerstvu práce prvú správu o odmeňovaní do 7. júna 2027 za obdobie od 1. augusta 2026 do 31. decembra 2026. Počet zamestnávaných zamestnancov na účely prvej vety je priemerný evidenčný počet zamestnancov za obdobie od 1. augusta 2026 do 31. decembra 2026.
 >
 > (4) Zamestnávateľ, ktorý zamestnáva od 100 do 149 zamestnancov, je povinný poskytnúť ministerstvu práce prvú správu o odmeňovaní do 7. júna 2031 za rok 2030.
 >
@@ -184,11 +186,11 @@ Odsek 1 poskytuje zamestnávateľom, ktorí vznikli pred 7. júnom 2026, lehotu 
 
 Odsek 2 odkladá poskytovanie informácie o priemernej úrovni odmien podľa kategórií (§ 6 ods. 1 písm. b): prvýkrát sa poskytne za rok 2027. Informáciu o úrovni vlastnej odmeny (§ 6 ods. 1 písm. a) možno žiadať od účinnosti zákona.
 
-Odseky 3 a 4 upravujú prvé správy o odmeňovaní. Zamestnávateľ s najmenej 150 zamestnancami poskytne prvú správu do 7. júna 2027 za obdobie od 1. augusta 2026 do 31. decembra 2026, teda za obdobie po uplynutí lehoty na zavedenie štruktúry odmeňovania. Zamestnávateľ so 100 až 149 zamestnancami poskytne prvú správu do 7. júna 2031 za rok 2030. Prahová hodnota 150 sa odlišuje od hraníc 250 a 100 v § 8 ods. 2 a 3; z toho vyplýva, že zamestnávatelia so 150 až 249 zamestnancami podajú prvú správu už v roku 2027 a ďalšie podľa trojročného cyklu § 8 ods. 3, zatiaľ čo zamestnávatelia s najmenej 250 zamestnancami po prvej správe prechádzajú na každoročný režim § 8 ods. 2. Počty sa určujú podľa § 2 ods. 2.
+Odseky 3 a 4 upravujú prvé správy o odmeňovaní. Zamestnávateľ s najmenej 150 zamestnancami poskytne prvú správu do 7. júna 2027 za obdobie od 1. augusta 2026 do 31. decembra 2026, teda za obdobie po uplynutí lehoty na zavedenie štruktúry odmeňovania. Od 1. 1. 2027 novela č. 344/2026 Z. z. doplnila do odseku 3 druhú vetu, podľa ktorej sa počet zamestnancov na tento účel určuje ako priemerný evidenčný počet za to isté obdobie od 1. augusta 2026 do 31. decembra 2026; zároveň bol odkaz na § 18 ods. 3 vypustený z § 2 ods. 2. Rozhodné obdobie pre prah 150 zamestnancov sa tak zhoduje s obdobím, za ktoré sa prvá správa podáva, a nepočíta sa za celý kalendárny rok 2026. Zamestnávateľ so 100 až 149 zamestnancami poskytne prvú správu do 7. júna 2031 za rok 2030; pri ňom sa počet zamestnancov naďalej určuje podľa § 2 ods. 2. Prahová hodnota 150 sa odlišuje od hraníc 250 a 100 v § 8 ods. 2 a 3; z toho vyplýva, že zamestnávatelia so 150 až 249 zamestnancami podajú prvú správu už v roku 2027 a ďalšie podľa trojročného cyklu § 8 ods. 3, zatiaľ čo zamestnávatelia s najmenej 250 zamestnancami po prvej správe prechádzajú na každoročný režim § 8 ods. 2.
 
 Odseky 5 až 7 upravujú prvé termíny pre štát: ministerstvo práce poskytne prvé údaje Európskej komisii podľa § 14 ods. 3 do 7. júna 2028, metodiky podľa § 14 ods. 4 zverejní do 30. júna 2026 a štatistický úrad poskytne prvé údaje podľa § 15 od 31. januára 2028 za rok 2026.
 
-Príklad: Spoločnosť založená v roku 2020 s priemerným evidenčným počtom 200 zamestnancov musela zaviesť štruktúru odmeňovania do 31. júla 2026, prvú správu poskytuje do 7. júna 2027 za päť mesiacov roka 2026 a ďalšiu v trojročnom cykle podľa § 8 ods. 3.
+Príklad: Spoločnosť založená v roku 2020 s priemerným evidenčným počtom 200 zamestnancov za obdobie od 1. augusta do 31. decembra 2026 musela zaviesť štruktúru odmeňovania do 31. júla 2026, prvú správu poskytuje do 7. júna 2027 za päť mesiacov roka 2026 a ďalšiu v trojročnom cykle podľa § 8 ods. 3. Ak by mala v januári až júli 2026 viac ako 150 zamestnancov, ale v rozhodnom období od augusta do decembra 2026 v priemere len 140, povinnosť podať prvú správu podľa odseku 3 by sa na ňu nevzťahovala.
 
 ### § 19 — Transpozičné ustanovenie
 

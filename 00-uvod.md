@@ -4,17 +4,17 @@
 
 ## O tomto komentári
 
-Komentár vykladá znenie zákona účinné od **7. 6. 2026**, ktoré je podľa portálu [Slov-Lex](https://www.slov-lex.sk/) účinné aj ku dňu spracovania (8. 12. 2026). Ide o pôvodné znenie zákona; Slov-Lex eviduje k zákonu jedno časové znenie a budúce znenie nie je ku dňu spracovania evidované. Komentár obsahuje doslovné znenie každého ustanovenia vrátane poznámok pod čiarou a jeho vecný výklad.
+Komentár vykladá znenie zákona účinné od **1. 1. 2027**, teda v znení zákona č. 344/2026 Z. z. Pôvodne bol spracovaný k pôvodnému zneniu účinnému od 7. 6. 2026 (stav k 8. 12. 2026). Komentár bol aktualizovaný na znenie účinné od 1. 1. 2027; prepracované boli ustanovenia § 2, § 8, § 15 a § 18. Slov-Lex eviduje k zákonu dve časové znenia; ďalšie budúce znenie nie je ku dňu aktualizácie (23. 12. 2026) evidované. Komentár obsahuje doslovné znenie každého ustanovenia vrátane poznámok pod čiarou a jeho vecný výklad.
 
 ## Základné údaje
 
 - **Číslo:** 76/2026 Z. z., **Názov:** zákon o rovnakom odmeňovaní mužov a žien za rovnakú prácu alebo za prácu rovnakej hodnoty a o zmene a doplnení niektorých zákonov, **Prijatý:** 15. apríla 2026
 - **Účinnosť:** 7. júna 2026 (Čl. V)
-- **Konsolidované znenie účinné od:** 7. 6. 2026
-- **Zdroj:** [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2026/76/20260607.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2026/76/ZZ_2026_76_20260607.pdf)
+- **Konsolidované znenie účinné od:** 1. 1. 2027 (v znení zákona č. 344/2026 Z. z.)
+- **Zdroj:** [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2026/76/20270101.html), [PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2026/76/ZZ_2026_76_20270101.pdf)
 - **Rozsah komentára:** 24 jednotiek (Čl. I § 1 – § 19, Čl. II, III, IV, V a príloha) v 2 kapitolách
 - **Preberaný predpis EÚ:** smernica Európskeho parlamentu a Rady (EÚ) 2023/970 z 10. mája 2023 (§ 19 a príloha)
-- **Súvisiace predpisy (podľa poznámok pod čiarou):** zákon č. 365/2004 Z. z. (antidiskriminačný zákon), zákon č. 311/2001 Z. z. Zákonník práce, zákon č. 125/2006 Z. z. o inšpekcii práce, zákon č. 5/2004 Z. z. o službách zamestnanosti
+- **Súvisiace predpisy (podľa poznámok pod čiarou):** zákon č. 365/2004 Z. z. (antidiskriminačný zákon), zákon č. 311/2001 Z. z. Zákonník práce, zákon č. 125/2006 Z. z. o inšpekcii práce, zákon č. 5/2004 Z. z. o službách zamestnanosti, zákon č. 344/2026 Z. z. o oficiálnej štatistike
 - **Novelizované predpisy:** Zákonník práce (Čl. II), zákon o službách zamestnanosti (Čl. III), zákon o inšpekcii práce (Čl. IV)
 
 ## Systematika zákona

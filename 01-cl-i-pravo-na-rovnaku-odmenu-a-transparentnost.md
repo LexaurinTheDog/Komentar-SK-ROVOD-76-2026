@@ -110,7 +110,7 @@ Príklad: Riaditeľka štátnej príspevkovej organizácie vymenovaná ministrom
 >
 > 7. prierezová diskriminácia, ktorou je diskriminácia z dôvodu pohlavia v súvislosti s odmeňovaním podľa prvého bodu až šiesteho bodu v kombinácii s ďalším dôvodom diskriminácie podľa osobitného predpisu.[12]
 >
-> (2) Počet zamestnávaných zamestnancov na účely § 5 ods. 3, § 8 ods. 2 až 4, § 14 ods. 5 a § 18 ods. 3 a 4 je priemerný evidenčný počet zamestnancov za predchádzajúci kalendárny rok.
+> (2) Počet zamestnávaných zamestnancov na účely § 5 ods. 3, § 8 ods. 2 až 4, § 14 ods. 5 a § 18 ods. 4 je priemerný evidenčný počet zamestnancov za predchádzajúci kalendárny rok.
 
 *Poznámka pod čiarou:* [7] § 226 ods. 2, § 228 ods. 1 a § 228a ods. 3 Zákonníka práce.
 
@@ -136,7 +136,7 @@ Kategória zamestnancov (písm. h) je zoskupenie zamestnancov vykonávajúcich r
 
 Pojem diskriminácia (písm. j) preberá formy diskriminácie z antidiskriminačného zákona (poznámky [8] až [12]), vždy v spojení s pohlavím a odmeňovaním, a dopĺňa ich o menej priaznivé zaobchádzanie z dôvodu tehotenstva a materskej dovolenky, z dôvodu uplatňovania práv zo zosúlaďovania rodinného a pracovného života a o prierezovú diskrimináciu (kombinácia pohlavia s ďalším dôvodom).
 
-Odsek 2 určuje rozhodný počet zamestnancov pre prahové hodnoty v § 5 ods. 3, § 8 ods. 2 až 4, § 14 ods. 5 a § 18 ods. 3 a 4 – ide o priemerný evidenčný počet za predchádzajúci kalendárny rok, nie o stav ku konkrétnemu dňu.
+Odsek 2 určuje rozhodný počet zamestnancov pre prahové hodnoty v § 5 ods. 3, § 8 ods. 2 až 4, § 14 ods. 5 a § 18 ods. 4 – ide o priemerný evidenčný počet za predchádzajúci kalendárny rok, nie o stav ku konkrétnemu dňu. Od 1. 1. 2027 novela č. 344/2026 Z. z. vypustila z tohto výpočtu odkaz na § 18 ods. 3. Pre prvú správu o odmeňovaní zamestnávateľov s najmenej 150 zamestnancami totiž § 18 ods. 3 druhá veta teraz ustanovuje osobitné rozhodné obdobie – priemerný evidenčný počet za obdobie od 1. augusta 2026 do 31. decembra 2026, nie za celý predchádzajúci kalendárny rok. Na ostatné uvedené prahy vrátane prvej správy zamestnávateľov so 100 až 149 zamestnancami podľa § 18 ods. 4 sa naďalej uplatní všeobecné pravidlo odseku 2.
 
 ### § 3 — Štruktúry odmeňovania
 
@@ -276,7 +276,7 @@ Príklad: Nevidiaci uchádzač o zamestnanie dostane informáciu o rozpätí ná
 
 **Znenie predpisu:**
 
-> (1) Zamestnávateľ podľa odsekov 2 a 3 je povinný poskytovať Ministerstvu práce, sociálnych vecí a rodiny Slovenskej republiky (ďalej len „ministerstvo práce“) správu o odmeňovaní mužov a žien (ďalej len „správa o odmeňovaní“) v rozsahu týchto informácií:
+> (1) Zamestnávateľ podľa odsekov 2 a 3 je povinný poskytovať Ministerstvu práce, sociálnych vecí a rodiny Slovenskej republiky (ďalej len „ministerstvo práce“) správu o odmeňovaní mužov a žien (ďalej len „správa o odmeňovaní“), ktorej vzor určuje ministerstvo práce elektronickým formulárom zverejneným na svojom webovom sídle, prostredníctvom ktorého sa správa o odmeňovaní musí vyhotoviť; správa o odmeňovaní sa poskytuje v rozsahu týchto informácií:
 >
 > a) rozdiel v odmeňovaní,
 >
@@ -318,9 +318,9 @@ Príklad: Nevidiaci uchádzač o zamestnanie dostane informáciu o rozpätí ná
 
 Ustanovenie § 8 zavádza kolektívny nástroj transparentnosti – pravidelnú správu o odmeňovaní mužov a žien, ktorú vybraní zamestnávatelia poskytujú Ministerstvu práce, sociálnych vecí a rodiny Slovenskej republiky. Na rozdiel od § 6 nejde o individuálnu informáciu, ale o súhrnné štatistické údaje o celej štruktúre zamestnancov.
 
-Odsek 1 určuje obsah správy. Písmená a) až d) vyžadujú rozdiel v odmeňovaní a medián rozdielu, a to osobitne aj pre doplnkové zložky odmeny; písmeno e) podiel mužov a žien, ktorým sa doplnkové zložky poskytujú; písmeno f) zastúpenie mužov a žien v kvartilových pásmach; písmeno g) rozdiel v odmeňovaní podľa kategórií zamestnancov, rozčlenený na základnú mzdu a doplnkové zložky. Pojmy sú vymedzené v § 2 ods. 1.
+Odsek 1 určuje formu a obsah správy. Od 1. 1. 2027 novela č. 344/2026 Z. z. doplnila, že vzor správy určuje ministerstvo práce elektronickým formulárom zverejneným na svojom webovom sídle a správa sa musí vyhotoviť prostredníctvom tohto formulára. Zamestnávateľ tak nemôže správu predložiť v ľubovoľnej vlastnej podobe; použitie formulára je podmienkou riadneho splnenia povinnosti a zároveň zabezpečuje porovnateľnosť údajov, ktoré ministerstvo práce zverejňuje podľa § 14 ods. 1 písm. c). Obsah správy sa nezmenil: písmená a) až d) vyžadujú rozdiel v odmeňovaní a medián rozdielu, a to osobitne aj pre doplnkové zložky odmeny; písmeno e) podiel mužov a žien, ktorým sa doplnkové zložky poskytujú; písmeno f) zastúpenie mužov a žien v kvartilových pásmach; písmeno g) rozdiel v odmeňovaní podľa kategórií zamestnancov, rozčlenený na základnú mzdu a doplnkové zložky. Pojmy sú vymedzené v § 2 ods. 1.
 
-Odseky 2 až 4 odstupňúvajú povinnosť podľa veľkosti (počet podľa § 2 ods. 2): zamestnávateľ s najmenej 250 zamestnancami poskytuje správu každoročne do 15. apríla za predchádzajúci rok, zamestnávateľ so 100 až 249 zamestnancami každé tri roky v rovnakej lehote, menší zamestnávateľ môže správu poskytnúť dobrovoľne. Osobitné prvé termíny upravuje § 18 ods. 3 a 4.
+Odseky 2 až 4 odstupňúvajú povinnosť podľa veľkosti (počet podľa § 2 ods. 2): zamestnávateľ s najmenej 250 zamestnancami poskytuje správu každoročne do 15. apríla za predchádzajúci rok, zamestnávateľ so 100 až 249 zamestnancami každé tri roky v rovnakej lehote, menší zamestnávateľ môže správu poskytnúť dobrovoľne. Osobitné prvé termíny upravuje § 18 ods. 3 a 4; pre prvú správu podľa § 18 ods. 3 sa počet zamestnancov určuje osobitne za obdobie od 1. augusta 2026 do 31. decembra 2026.
 
 Odsek 5 vyžaduje predchádzajúce prerokovanie správy so zástupcami zamestnancov a priznáva im prístup k metodikám, ktoré zamestnávateľ pri jej príprave používa. Odsek 6 umožňuje správu zverejniť na webovom sídle zamestnávateľa; povinné zverejnenie údajov podľa ods. 1 písm. a) až f) zabezpečuje ministerstvo práce (§ 14 ods. 1 písm. c).
 
@@ -330,7 +330,7 @@ Odsek 8 zakladá právo žiadať dodatočné vysvetlenie vrátane dôvodov rozdi
 
 Nesplnenie povinnosti podľa ods. 1 až 3 sankcionuje ministerstvo práce podľa § 16. Porušenie § 8 má zároveň účinky podľa § 12.
 
-Príklad: Zamestnávateľ s priemerným evidenčným počtom 180 zamestnancov za predchádzajúci rok patrí do režimu ods. 3 – správu poskytuje raz za tri roky, prvú v termíne podľa § 18 ods. 3.
+Príklad: Zamestnávateľ s priemerným evidenčným počtom 180 zamestnancov za obdobie od 1. augusta do 31. decembra 2026 poskytne prvú správu do 7. júna 2027 podľa § 18 ods. 3, a to na elektronickom formulári ministerstva práce. Ak má aj v ďalších rokoch 100 až 249 zamestnancov (podľa § 2 ods. 2), patrí do režimu ods. 3 – ďalšie správy poskytuje raz za tri roky.
 
 ### § 9 — Spoločné posúdenie odmeňovania
 

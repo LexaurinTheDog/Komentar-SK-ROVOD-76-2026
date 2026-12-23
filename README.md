@@ -4,7 +4,7 @@ Odborný komentár k slovenskému zákonu o rovnakom odmeňovaní mužov a žien
 
 Zákon zakotvuje právo mužov a žien na rovnakú odmenu za rovnakú prácu alebo za prácu rovnakej hodnoty a zavádza nástroje transparentnosti odmeňovania: povinnosť zaviesť štruktúru odmeňovania založenú na objektívnych kritériách, informácie o nástupnej odmene pre uchádzačov o zamestnanie a zákaz pýtať sa na predchádzajúcu mzdu, sprístupnenie kritérií odmeňovania, právo zamestnanca na informácie o úrovni odmien v jeho kategórii, zákaz doložiek o mlčanlivosti o vlastnej odmene, správy o odmeňovaní mužov a žien pre ministerstvo práce a spoločné posúdenie odmeňovania pri neodôvodnenom rozdiele najmenej 5 %. Upravuje tiež nárok na plnú náhradu ujmy, osobitnú premlčaciu dobu, presun dôkazného bremena, porovnávanie mimo jedného zamestnávateľa, monitorovanie, správny delikt a prechodné obdobia. Novelizačné články menia Zákonník práce (rovnaké odmeňovanie aj medzi zamestnancami rovnakého pohlavia), zákon o službách zamestnanosti a zákon o inšpekcii práce. Zákonom sa preberá smernica (EÚ) 2023/970.
 
-Konsolidované znenie účinné od **7. 6. 2026**, zdroj [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2026/76/20260607.html) ([PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2026/76/ZZ_2026_76_20260607.pdf)). Ide o pôvodné znenie zákona, ktoré je ku dňu spracovania (8. 12. 2026) účinné; budúce znenie nie je na Slov-Lexe evidované.
+Konsolidované znenie účinné od **1. 1. 2027** (v znení zákona č. 344/2026 Z. z.), zdroj [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2026/76/20270101.html) ([PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2026/76/ZZ_2026_76_20270101.pdf)). Komentár bol aktualizovaný na znenie účinné od 1. 1. 2027; prepracované boli ustanovenia § 2, § 8, § 15 a § 18. Ďalšie budúce znenie nie je na Slov-Lexe ku dňu aktualizácie (23. 12. 2026) evidované.
 
 ## Obsah
 
@@ -15,7 +15,7 @@ Pozri [INDEX.md](INDEX.md) — prehľad kapitol podľa systematiky zákona. Podr
 
 ## Metóda
 
-Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (znenie účinné od 7. 6. 2026) a overené kontrolným súčtom SHA-256. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona, jeho poznámok pod čiarou a prílohy. **Judikatúra nie je súčasťou tejto verzie** komentára. Príklady v komentári sú fiktívne.
+Doslovné znenie bolo strojovo prevzaté z oficiálneho portálu Slov-Lex (znenie účinné od 1. 1. 2027) a overené kontrolným súčtom SHA-256. Výklad vznikol bez využitia komerčných právnych databáz, výlučne na základe textu zákona, jeho poznámok pod čiarou a prílohy. **Judikatúra nie je súčasťou tejto verzie** komentára. Príklady v komentári sú fiktívne.
 
 ## Licencia
 
